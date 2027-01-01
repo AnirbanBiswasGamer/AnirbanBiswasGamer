@@ -63,6 +63,7 @@ I'm not a traditional software developer. I build most of my applications with t
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnirbanBiswasGamer&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnirbanBiswasGamer&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" height="150" />
+  <img src="https://img.shields.io/github/followers/AnirbanBiswasGamer?label=Followers&style=for-the-badge&color=34d399&labelColor=1f2635" alt="Followers" />
+  <img src="https://img.shields.io/badge/Public%20Repos-14%2B-38bdf8?style=for-the-badge&labelColor=1f2635" alt="Public Repos" />
+  <img src="https://img.shields.io/github/stars/AnirbanBiswasGamer?affiliations=OWNER&style=for-the-badge&color=fb923c&labelColor=1f2635" alt="Total Stars" />
 </div>
