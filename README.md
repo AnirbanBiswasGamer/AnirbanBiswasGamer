@@ -2,7 +2,7 @@
 
 # Hi, I'm Anirban B.
 
-### Building fast, lightweight desktop tools in Rust & C#.
+### Turning ideas into fast, lightweight desktop tools with AI.
 
 <p>
   <a href="https://anirbanbiswasgamer.github.io/Key-Trigger/">
@@ -14,6 +14,12 @@
 </p>
 
 </div>
+
+---
+
+## About Me
+
+I'm not a traditional software developer. I build most of my applications with the help of AI coding tools, focusing on solving real problems I run into myself: coming up with the ideas, guiding the design, testing everything in real apps and games, and sharing the results openly so others can use and improve them.
 
 ---
 
@@ -33,12 +39,15 @@
 
 ---
 
-## Tech Stack
+## Languages & Tools I Build With
 
 <p>
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=fb923c" alt="Rust" />
+  <img src="https://img.shields.io/badge/Go-1f2635?style=for-the-badge&logo=go&logoColor=00add8" alt="Go" />
   <img src="https://img.shields.io/badge/C%23-1f2635?style=for-the-badge&logo=dotnet&logoColor=38bdf8" alt="C#" />
   <img src="https://img.shields.io/badge/.NET%208-1f2635?style=for-the-badge&logo=dotnet&logoColor=512bd4" alt=".NET 8" />
+  <img src="https://img.shields.io/badge/HTML5-1f2635?style=for-the-badge&logo=html5&logoColor=e34f26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1f2635?style=for-the-badge&logo=css3&logoColor=1572b6" alt="CSS3" />
   <img src="https://img.shields.io/badge/Win32%20API-1f2635?style=for-the-badge&logo=windows11&logoColor=0078d4" alt="Win32 API" />
   <img src="https://img.shields.io/badge/Git-1f2635?style=for-the-badge&logo=git&logoColor=f05032" alt="Git" />
 </p>
